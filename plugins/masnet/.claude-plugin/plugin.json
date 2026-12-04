@@ -1,0 +1,22 @@
+{
+  "name": "masnet",
+  "displayName": "Masnet",
+  "version": "1.7.0",
+  "description": "Compras públicas de Chile desde Claude: busque y evalúe licitaciones de Mercado Público, cite las bases y pregunte a KIM, consulte precios de mercado y órdenes de compra. Con su autorización, deje notas, recordatorios y marcas que se deshacen durante 24 horas, prepare correos, decisiones, líneas de oferta y cotizaciones que usted confirma en Masnet y, con Administración, proponga cambios en la configuración de la empresa. Incluye el conector MCP de Masnet y skills que enseñan cada flujo.",
+  "author": {
+    "name": "Masnet SpA",
+    "url": "https://masnet.com"
+  },
+  "homepage": "https://masnet.com/ai/conectores",
+  "privacyPolicyUrl": "https://masnet.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "masnet",
+    "mercado-publico",
+    "licitaciones",
+    "compras-publicas",
+    "chile",
+    "precios"
+  ],
+  "icon": "./assets/icon.png"
+}

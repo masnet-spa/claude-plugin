@@ -1,0 +1,19 @@
+{
+  "name": "masnet",
+  "owner": {
+    "name": "Masnet SpA",
+    "url": "https://masnet.com"
+  },
+  "metadata": {
+    "description": "Plugins oficiales de Masnet para Claude: compras públicas de Chile desde el asistente."
+  },
+  "plugins": [
+    {
+      "name": "masnet",
+      "source": "./plugins/masnet",
+      "description": "Licitaciones de Mercado Público, bases, KIM, precios de mercado y órdenes de compra en Masnet, con su cuenta y sus permisos: acciones propias que se deshacen y propuestas que usted confirma en Masnet.",
+      "category": "productivity",
+      "homepage": "https://masnet.com/ai/conectores"
+    }
+  ]
+}
