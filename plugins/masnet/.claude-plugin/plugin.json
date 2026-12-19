@@ -8,7 +8,11 @@
     "url": "https://masnet.com"
   },
   "homepage": "https://masnet.com/ai/conectores",
+  "repository": "https://github.com/masnet-spa/claude-plugin",
+  "documentationUrl": "https://masnet.com/ai/conectores",
+  "supportUrl": "https://masnet.com/ai/conectores#soporte",
   "privacyPolicyUrl": "https://masnet.com/privacy",
+  "termsOfServiceUrl": "https://masnet.com/terms",
   "license": "MIT",
   "keywords": [
     "masnet",
