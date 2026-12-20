@@ -21,8 +21,8 @@ administra la empresa que la habilite para asistentes externos.
 | Algo que llega a otras personas, sale de la empresa o no tiene vuelta: correos, borradores, mensajes, discusión, decisiones, líneas de oferta, aprobaciones, cotizaciones, Excel, tareas del equipo, flags, organizar licitaciones | Propuesta que la persona confirma en Masnet viendo el contenido exacto | Que espera su confirmación y el enlace para confirmarla |
 
 Para una escritura que ninguna herramienta propia cubre, busque la ficha con `action_find` y propóngala con
-`action_propose`, con los campos de la ficha. Si `action_find` no trae nada que calce, diga que no se puede desde
-aquí y entregue el lugar en la app.
+`action_propose`, con los campos de la ficha.
+Si nada de lo que tiene a la vista cubre lo que pide, diga que no se puede desde aquí y entregue el lugar en la app.
 
 ## Acciones directas
 

@@ -9,7 +9,7 @@ confirma en Masnet.
 
 ## Qué incluye
 
-- **Conector MCP de Masnet** (`https://mcp.masnet.com/mcp`, versión 1.7.0): hasta 47 herramientas, según lo que
+- **Conector MCP de Masnet** (`https://mcp.masnet.com/mcp`, versión 1.13.0): hasta 51 herramientas, según lo que
   usted conceda al conectar, que responden con sus datos y sus permisos en la empresa que elige al autorizar, cada
   resultado con su enlace para abrirlo en Masnet.
 - **Skills** que enseñan a Claude a usar Masnet bien:
